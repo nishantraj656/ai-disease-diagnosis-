@@ -1,0 +1,43 @@
+                                    precision    recall  f1-score   support
+
+               acute bronchiolitis       0.98      0.99      0.98       234
+                  acute bronchitis       0.93      0.98      0.95       228
+                acute pancreatitis       0.96      0.95      0.95       231
+                           anxiety       1.00      1.00      1.00       239
+              arthritis of the hip       0.97      0.99      0.98       239
+benign prostatic hyperplasia (bph)       1.00      1.00      1.00       241
+                          bursitis       1.00      0.99      0.99       240
+                     cholecystitis       0.96      0.97      0.97       231
+    complex regional pain syndrome       0.92      0.95      0.93       229
+                        concussion       1.00      1.00      1.00       238
+     conjunctivitis due to allergy       1.00      1.00      1.00       243
+                          cystitis       1.00      0.98      0.99       243
+                     dental caries       1.00      1.00      1.00       237
+                    diverticulitis       0.95      0.98      0.97       232
+                            eczema       0.95      0.97      0.96       235
+                       esophagitis       0.99      1.00      0.99       239
+      fungal infection of the hair       0.97      0.95      0.96       236
+       gastrointestinal hemorrhage       0.98      0.99      0.99       240
+                              gout       1.00      0.99      0.99       238
+                      hypoglycemia       1.00      1.00      1.00       243
+        infectious gastroenteritis       0.76      0.94      0.84       186
+                 injury to the arm       0.99      1.00      0.99       241
+                 injury to the leg       0.99      0.99      0.99       237
+                     liver disease       0.99      1.00      1.00       239
+                   marijuana abuse       1.00      1.00      1.00       242
+     noninfectious gastroenteritis       0.92      0.66      0.77       183
+                     nose disorder       0.99      0.98      0.98       240
+     obstructive sleep apnea (osa)       1.00      1.00      1.00       239
+         peripheral nerve disorder       0.98      0.98      0.98       237
+                         pneumonia       0.98      0.93      0.95       225
+                   spinal stenosis       0.87      0.87      0.87       218
+                       spondylosis       0.89      0.83      0.86       218
+              spontaneous abortion       0.96      0.82      0.89       225
+                  sprain or strain       0.98      0.98      0.98       237
+                      strep throat       1.00      0.98      0.99       238
+                      vaginal cyst       0.84      0.96      0.90       226
+                        vulvodynia       0.97      0.97      0.97       238
+
+                          accuracy                           0.96      8605
+                         macro avg       0.96      0.96      0.96      8605
+                      weighted avg       0.97      0.96      0.96      8605
